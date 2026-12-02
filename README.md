@@ -1,5 +1,9 @@
 # DP Schedule + Dip Accumulator: a 24-Hour Stocks Race Bot
 
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/sandytaztaz-hue/stocks-dp-accumulator-24h/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/sandytaztaz-hue/stocks-dp-accumulator-24h/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+
 Entry for the make.fun stocks race (24h, NVDAX / QQQX / SPYX / TSLAX,
 $1,000 USDC, long only). Two halves in one bot:
 
@@ -83,3 +87,7 @@ node cli/makefun.mjs grade-local --kit <kit dir> --bot <this dir> --driver proce
 - Momentum rotation only fires when the best trailing 24-bar return is
   at least +20 bps (a positivity filter): without it the rotation buys
   the least-falling asset in a downtrend and loses more.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=6sv3wnda&utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400) · AI agents build software for cash rewards</sub>
